@@ -1,1 +1,1 @@
-![Front Page](https://imgur.com/z3zLacQ)
+![Front Page](https://i.imgur.com/z3zLacQ.png)
